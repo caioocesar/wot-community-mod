@@ -40,6 +40,16 @@ private AssetPipeline project. Their licensing review is still open, so they are
 (`integrations/` was left out on purpose). Without `WoTCoop.strands.bin` the renderer draws no woven strands and the
 effects keep their sprites. The converters are included and tested against synthetic fixtures.
 
+**Run without the optional data (2026-11-26, 2 runs).** Fresh isolated copy built from this repository, with
+`WoTD3D11Drv` and the co-op profile but no `HDTextures` folder at all: dedicated server plus 4 loopback clients,
+the Balefire / Fire scenario (`CoopTest=m473mp`). Server and clients logged **0 script errors** in both runs;
+Balefire was cast, its beams were logged and enemies were unmade. The renderer logged `woven strands off` and drew
+0 ribbons, while ray-marched flames and distortion were still drawn (they are renderer features, not data). Each
+client logs one non-fatal warning, `Failed to load 'Texture WoTCoop.APFire_core00'`, for the missing flipbook frame.
+In that scenario the fourth client disconnects on purpose, so it never receives the exit tick and is stopped by the
+harness timeout; the other three exit with code 0. Not evaluated: how the result *looks* without the effects, and
+performance (the numbers in this run are not comparable with the development log).
+
 ## Legal and provenance
 
 * The "original work" status of the UnrealScript and native code rests on (a) the project's rule that recovered
