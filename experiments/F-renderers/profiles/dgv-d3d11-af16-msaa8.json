@@ -1,0 +1,47 @@
+{
+  "description": "Original D3DDrv on dgVoodoo2 v2.87.5 (official GitHub release), DirectX 7 -> d3d11_fl11_0, app windowed (emulated GeForce Ti 4800 reports windowed rendering), watermark off, app-driven filtering/AA; FPS 120, forced 16x anisotropic filtering, 8x MSAA",
+  "files": [
+    {
+      "from": "{CACHE}/downloads/dgvoodoo2-v2.87.5/extracted/MS/x86/DDraw.dll",
+      "to": "System/ddraw.dll"
+    },
+    {
+      "from": "{CACHE}/downloads/dgvoodoo2-v2.87.5/extracted/MS/x86/D3DImm.dll",
+      "to": "System/D3DImm.dll"
+    },
+    {
+      "from": "{CACHE}/downloads/dgvoodoo2-v2.87.5/extracted/dgVoodoo.conf",
+      "to": "System/dgVoodoo.conf"
+    }
+  ],
+  "conf": {
+    "System/dgVoodoo.conf": {
+      "General": {
+        "OutputAPI": "d3d11_fl11_0",
+        "FullScreenMode": "false",
+        "ScalingMode": "unspecified"
+      },
+      "DirectX": {
+        "dgVoodooWatermark": "false",
+        "VRAM": "1024",
+        "Filtering": "16",
+        "Antialiasing": "8x",
+        "VideoCard": "geforce_ti_4800"
+      },
+      "GeneralExt": {
+        "FPSLimit": "120"
+      }
+    }
+  },
+  "ini": {
+    "Engine.Engine": {
+      "GameRenderDevice": "D3DDrv.D3DRenderDevice",
+      "WindowedRenderDevice": "D3DDrv.D3DRenderDevice"
+    },
+    "WinDrv.WindowsClient": {
+      "StartupFullscreen": "False",
+      "WindowedViewportX": "1024",
+      "WindowedViewportY": "768"
+    }
+  }
+}

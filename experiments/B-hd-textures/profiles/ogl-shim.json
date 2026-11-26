@@ -1,0 +1,34 @@
+{
+  "description": "Original OpenGlDrv with the wotgl32 pass-through opengl32.dll (our own code: trims GL_EXTENSIONS so the 1999 renderer does not overflow, FPS cap 120 in wglSwapBuffers); MaxLogTextureSize=11 (2048) to test HD textures; windowed 1024x768",
+  "files": [
+    {
+      "from": "{CACHE}/build/wotgl32/opengl32.dll",
+      "to": "System/opengl32.dll"
+    }
+  ],
+  "conf": {
+    "System/wotgl32.ini": {
+      "wotgl32": {
+        "FPSLimit": "120",
+        "CaptureEveryMs": "250",
+        "Offscreen": "1",
+        "OffscreenWidth": "1024",
+        "OffscreenHeight": "768"
+      }
+    }
+  },
+  "ini": {
+    "Engine.Engine": {
+      "GameRenderDevice": "OpenGLDrv.OpenGLRenderDevice",
+      "WindowedRenderDevice": "OpenGLDrv.OpenGLRenderDevice"
+    },
+    "OpenGLDrv.OpenGLRenderDevice": {
+      "MaxLogTextureSize": "11"
+    },
+    "WinDrv.WindowsClient": {
+      "StartupFullscreen": "False",
+      "WindowedViewportX": "1024",
+      "WindowedViewportY": "768"
+    }
+  }
+}

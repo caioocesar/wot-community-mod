@@ -1,0 +1,8 @@
+{
+  "description": "Original D3DDrv through the GOG DirectX 1-7 wrapper (ddraw.dll 4.7.0.700), wrapper presenting windowed",
+  "conf": {"System/dxcfg.ini": {"dxcfg": {"display": "windowed"}}},
+  "ini": {
+    "Engine.Engine": {"GameRenderDevice": "D3DDrv.D3DRenderDevice", "WindowedRenderDevice": "D3DDrv.D3DRenderDevice"},
+    "WinDrv.WindowsClient": {"StartupFullscreen": "True", "FullscreenViewportX": "1024", "FullscreenViewportY": "768"}
+  }
+}

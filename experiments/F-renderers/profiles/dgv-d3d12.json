@@ -1,0 +1,16 @@
+{
+  "description": "Original D3DDrv on dgVoodoo2 v2.87.5 (official GitHub release), DirectX 7 -> d3d12_fl11_0, windowed, watermark off, app-driven filtering/AA",
+  "files": [
+    {"from": "{CACHE}/downloads/dgvoodoo2-v2.87.5/extracted/MS/x86/DDraw.dll", "to": "System/ddraw.dll"},
+    {"from": "{CACHE}/downloads/dgvoodoo2-v2.87.5/extracted/MS/x86/D3DImm.dll", "to": "System/D3DImm.dll"},
+    {"from": "{CACHE}/downloads/dgvoodoo2-v2.87.5/extracted/dgVoodoo.conf", "to": "System/dgVoodoo.conf"}
+  ],
+  "conf": {"System/dgVoodoo.conf": {
+    "General": {"OutputAPI": "d3d12_fl11_0", "FullScreenMode": "false", "ScalingMode": "unspecified"},
+    "DirectX": {"dgVoodooWatermark": "false", "VRAM": "1024", "Filtering": "appdriven", "Antialiasing": "appdriven"}
+  }},
+  "ini": {
+    "Engine.Engine": {"GameRenderDevice": "D3DDrv.D3DRenderDevice", "WindowedRenderDevice": "D3DDrv.D3DRenderDevice"},
+    "WinDrv.WindowsClient": {"StartupFullscreen": "True", "FullscreenViewportX": "1024", "FullscreenViewportY": "768"}
+  }
+}

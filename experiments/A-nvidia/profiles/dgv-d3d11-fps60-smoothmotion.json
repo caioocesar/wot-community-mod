@@ -1,0 +1,47 @@
+{
+  "description": "A2 Smooth Motion test (AWAITING OWNER ACTION): dgVoodoo2 -> D3D11, game capped at 60 real fps (FPSLimit=60, keeps game speed correct) so NVIDIA Smooth Motion can present ~120 on the 120 Hz display; windowed 1920x1080 on the visible desktop. Enable Smooth Motion for this copy's System\\WoT.exe in the NVIDIA App first.",
+  "files": [
+    {
+      "from": "{CACHE}/downloads/dgvoodoo2-v2.87.5/extracted/MS/x86/DDraw.dll",
+      "to": "System/ddraw.dll"
+    },
+    {
+      "from": "{CACHE}/downloads/dgvoodoo2-v2.87.5/extracted/MS/x86/D3DImm.dll",
+      "to": "System/D3DImm.dll"
+    },
+    {
+      "from": "{CACHE}/downloads/dgvoodoo2-v2.87.5/extracted/dgVoodoo.conf",
+      "to": "System/dgVoodoo.conf"
+    }
+  ],
+  "conf": {
+    "System/dgVoodoo.conf": {
+      "General": {
+        "OutputAPI": "d3d11_fl11_0",
+        "FullScreenMode": "false",
+        "ScalingMode": "unspecified"
+      },
+      "DirectX": {
+        "dgVoodooWatermark": "false",
+        "VRAM": "1024",
+        "Filtering": "appdriven",
+        "Antialiasing": "appdriven",
+        "VideoCard": "geforce_ti_4800"
+      },
+      "GeneralExt": {
+        "FPSLimit": "60"
+      }
+    }
+  },
+  "ini": {
+    "Engine.Engine": {
+      "GameRenderDevice": "D3DDrv.D3DRenderDevice",
+      "WindowedRenderDevice": "D3DDrv.D3DRenderDevice"
+    },
+    "WinDrv.WindowsClient": {
+      "StartupFullscreen": "False",
+      "WindowedViewportX": "1920",
+      "WindowedViewportY": "1080"
+    }
+  }
+}

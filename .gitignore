@@ -1,0 +1,156 @@
+# ---------------------------------------------------------------------------
+# Wheel of Time Community Mod — strict ignore policy.
+# This repository holds ONLY original code, tools, docs, config and synthetic
+# test fixtures. Never commit anything that came out of the game install.
+# See docs/LEGAL_CONSIDERATIONS.md.
+# ---------------------------------------------------------------------------
+
+# --- Original game executables, libraries and installers -------------------
+*.exe
+*.dll
+*.ocx
+*.sys
+*.drv
+*.msi
+*.cab
+*.bin
+*.dat
+*.hashdb
+
+# --- Unreal Engine 1 / Wheel of Time packages (proprietary content) --------
+*.u
+*.wot
+*.utx
+*.uax
+*.umx
+*.usx
+*.unr
+*.usa
+*.uxx
+*.int
+*.frt
+*.det
+*.itt
+*.est
+*.ucl
+# Game configuration copies and logs (may contain machine-specific data)
+WoT.ini
+User.ini
+Default.ini
+DefUser.ini
+WoTPawns.ini
+*.log
+
+# --- Media: textures, models, sounds, music, movies -------------------------
+*.pcx
+*.bmp
+*.tga
+*.dds
+*.png
+*.jpg
+*.jpeg
+*.psd
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.mov
+*.avi
+*.mp4
+*.3d
+*.t3d
+*.obj
+*.fbx
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.psk
+*.psa
+!tests/fixtures/**/*.png
+
+# --- Decompiled / exported proprietary scripts -------------------------------
+# Our own UnrealScript lives only under experiments/packages/ and mod/ and must start
+# with the "// Original work" header (enforced by wotaudit.repoguard).
+*.uc
+Classes/
+!experiments/packages/*/Classes/
+!experiments/packages/*/Classes/*.uc
+!mod/*/Classes/
+!mod/*/Classes/*.uc
+exported/
+extracted/
+decompiled/
+private/
+
+# --- Reverse-engineering and audit outputs (kept in the cache directory, outside the repository) -------
+*.idb
+*.i64
+*.til
+*.nam
+*.id0
+*.id1
+*.id2
+*.ghidra
+*.gpr
+*.rep/
+dumps/
+cache/
+out/
+output/
+scratch/
+tmp/
+temp/
+*.dmp
+
+# --- Binary / test installations --------------------------------------------
+game/
+install/
+working-copy/
+testinstall/
+WheelOfTime/
+The Wheel of Time/
+System/
+Maps/
+Textures/
+Sounds/
+Music/
+Movies/
+
+# --- Secrets ---------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets.*
+credentials.*
+*.token
+.doppler*
+
+# --- Commercially licensed assets / AI service outputs ---------------------
+licensed/
+meshy/
+ai-outputs/
+
+# --- Python / tooling -------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- OS / editors -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

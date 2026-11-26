@@ -1,0 +1,34 @@
+{
+  "description": "WoTD3D11Drv (our D3D11 render device, fork of dpJudas' D3D11Drv with a WOT configuration), windowed 1024x768, 120 fps cap; netspeed 10000 so loopback MP clients are not capped at netspeed/64 = 40 fps",
+  "files": [
+    {
+      "from": "{CACHE}/build/wotd3d11drv/WoTD3D11Drv.dll",
+      "to": "System/WoTD3D11Drv.dll"
+    }
+  ],
+  "ini": {
+    "Engine.Engine": {
+      "GameRenderDevice": "WoTD3D11Drv.D3D11RenderDevice",
+      "WindowedRenderDevice": "WoTD3D11Drv.D3D11RenderDevice"
+    },
+    "WinDrv.WindowsClient": {
+      "StartupFullscreen": "False",
+      "WindowedViewportX": "1024",
+      "WindowedViewportY": "768"
+    },
+    "WoTD3D11Drv.D3D11RenderDevice": {
+      "UseVSync": "False",
+      "FPSLimit": "120",
+      "StatsEveryFrames": "600",
+      "LightMode": "OneXBlending",
+      "GammaMode": "0",
+      "GammaOffset": "0.000000",
+      "AntialiasMode": "Off",
+      "Bloom": "False",
+      "Hdr": "False"
+    },
+    "Engine.Player": {
+      "ConfiguredInternetSpeed": "10000"
+    }
+  }
+}

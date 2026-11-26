@@ -1,0 +1,6 @@
+# Python 3.11+ (tested with 3.12). The audit/inspection tools (tools/wotaudit) need nothing else;
+# the asset and texture tools (tools/wotlab) and the test suite need:
+numpy
+pillow
+scipy
+scikit-image

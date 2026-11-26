@@ -1,0 +1,10 @@
+{
+  "description": "WoTProbeDrv (our own minimal render device, draws nothing): proves an open-source render device loads in WoT and measures the interface (call counts, FTextureInfo layout, texture sizes) at run time",
+  "files": [
+    {"from": "{CACHE}/build/wotprobedrv/WoTProbeDrv.dll", "to": "System/WoTProbeDrv.dll"}
+  ],
+  "ini": {
+    "Engine.Engine": {"GameRenderDevice": "WoTProbeDrv.ProbeRenderDevice", "WindowedRenderDevice": "WoTProbeDrv.ProbeRenderDevice"},
+    "WinDrv.WindowsClient": {"StartupFullscreen": "False", "WindowedViewportX": "1024", "WindowedViewportY": "768"}
+  }
+}

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Refuse proprietary game content (packages, binaries, media, oversized files).
+# Enabled with: git config core.hooksPath .githooks
+exec python -c "import sys; sys.path.insert(0, 'tools'); from wotaudit.repoguard import main; sys.exit(main())"

@@ -1,0 +1,7 @@
+{
+  "description": "Software renderer (SoftDrv), windowed 1024x768; GOG files untouched",
+  "ini": {
+    "Engine.Engine": {"GameRenderDevice": "SoftDrv.SoftwareRenderDevice", "WindowedRenderDevice": "SoftDrv.SoftwareRenderDevice"},
+    "WinDrv.WindowsClient": {"StartupFullscreen": "False", "WindowedViewportX": "1024", "WindowedViewportY": "768"}
+  }
+}
