@@ -1,3 +1,4 @@
+import os
 import tempfile
 import unittest
 from pathlib import Path
@@ -54,7 +55,7 @@ class WorkCopyTest(unittest.TestCase):
         with self.assertRaises(NotAWorkCopy):
             WorkCopy(self.root)
         WorkCopy.mark(self.root, protected=())
-        self.assertEqual(WorkCopy(self.root, protected=()).root, self.root.resolve())
+        self.assertEqual(WorkCopy(self.root, protected=()).root, Path(os.path.abspath(self.root)))
 
     def test_refuses_protected_original(self):
         WorkCopy.mark(self.root, protected=())
